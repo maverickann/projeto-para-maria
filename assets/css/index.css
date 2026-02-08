@@ -1,0 +1,56 @@
+body{
+    margin: 0px;
+    background-color: rgb(19, 15, 10);
+}
+.foto-mary {
+
+}
+.nav{
+    background-color: aquamarine;
+padding: 20px;
+font-size: x-large;
+font-family: "Imperial Script", cursive;
+}
+.nav-bar{
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: right;
+    align-items: center;
+}
+.info {
+    background-color: blue;
+     justify-content: space-between;
+     align-content: center;
+    align-items: center;
+   border-radius: 20px;
+    overflow: hidden;
+padding: 10px;
+width: 500px;
+color: white;
+box-shadow: 10px 15px;
+font-size: larger;
+font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style:normal;
+  margin: 20px;
+}
+#campo-nome {
+    border-radius: 10px;
+}
+
+#campo-adjetivo {
+border-radius: 10px;
+}
+.separa {
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+button{
+    border-radius: 30px;
+    background-color: rgb(13, 247, 13);
+}
